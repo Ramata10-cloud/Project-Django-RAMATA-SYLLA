@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Dashboard Gestion - Planning des Cours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .dashboard-container {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 900px;
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #e0e7ff;
+        }
+
+        p.subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            font-weight: 600;
+            color: #cbd5e1;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-around;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #fff;
+            color: #2c3e50;
+            flex: 1 1 200px;
+            max-width: 260px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.3);
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 36px rgba(102, 126, 234, 0.5);
+        }
+
+        .card .number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #4f46e5;
+        }
+        .card .label {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 1.1px;
+        }
+
+        a.return-link {
+            display: inline-block;
+            margin-top: 45px;
+            background-color: #4f46e5;
+            color: white;
+            padding: 14px 36px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: background-color 0.3s ease;
+        }
+        a.return-link:hover {
+            background-color: #3730a3;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <h1>Section Gestion</h1>
+        <p class="subtitle">Statistiques</p>
+
+        <div class="cards">
+            <div class="card">
+                <div class="number">{{ nb_filieres }}</div>
+                <div class="label">Filières</div>
+            </div>
+            <div class="card">
+                <div class="number">{{ nb_classes }}</div>
+                <div class="label">Classes</div>
+            </div>
+            <div class="card">
+                <div class="number">{{ nb_cours }}</div>
+                <div class="label">Cours</div>
+            </div>
+        </div>
+
+        <a href="/" class="return-link">← Retour à l'accueil</a>
+    </div>
+</body>
+</html>

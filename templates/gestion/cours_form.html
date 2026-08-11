@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajouter / Modifier un Cours</title>
+</head>
+<body>
+  <h1>Ajouter / Modifier un Cours</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Enregistrer</button>
+  </form>
+  <a href="{% url 'cours_list' %}">← Retour à la liste des cours</a>
+</body>
+</html>

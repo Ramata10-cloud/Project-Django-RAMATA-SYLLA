@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Ajouter / Modifier une Filière</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #001f3f, #0074D9);
+            color: #f0f8ff;
+            margin: 0;
+            padding: 40px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .form-container {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 116, 217, 0.5);
+            padding: 30px 40px;
+            max-width: 500px;
+            width: 100%;
+            border: 2px solid #3399ff;
+        }
+        h1 {
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #cce7ff;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        form p {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 12px 15px;
+            border-radius: 8px;
+            border-left: 5px solid #66b2ff;
+            margin: 0;
+            font-size: 1rem;
+        }
+        button {
+            background-color: #66b2ff;
+            color: #001f3f;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(102, 178, 255, 0.5);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        button:hover {
+            background-color: #cce7ff;
+            color: #003366;
+        }
+        a {
+            display: block;
+            margin-top: 25px;
+            text-align: center;
+            color: #66b2ff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: #cce7ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Ajouter / Modifier une Filière</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Enregistrer</button>
+        </form>
+        <a href="{% url 'filiere_list' %}">← Retour à la liste des filières</a>
+    </div>
+</body>
+</html>

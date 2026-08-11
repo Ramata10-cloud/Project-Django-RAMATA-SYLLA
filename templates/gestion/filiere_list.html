@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Liste des Filières - Planning des Cours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #0b3d91;
+            margin: 0;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background: rgba(255,255,255,0.95);
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            max-width: 600px;
+            width: 100%;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 700;
+            font-size: 2.2em;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            background-color: #e0e7ff;
+            border-radius: 12px;
+            font-size: 1.1em;
+            box-shadow: 0 2px 6px rgba(102, 126, 234, 0.3);
+            color: #2c3e50;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        li:hover {
+            background-color: #c7d2fe;
+        }
+        a.return-link {
+            display: block;
+            margin-top: 30px;
+            text-align: center;
+            background-color: #0b3d91;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            max-width: 200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        a.return-link:hover {
+            background-color: #092f6f;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Liste des Filières</h1>
+        <ul>
+            <li>Informatique</li>
+            <li>Gestion</li>
+            <li>Mathématiques</li>
+            <li>Physique</li>
+            <li>Chimie</li>
+            <li>Biologie</li>
+            <li>Économie</li>
+        </ul>
+        <a href="gestion.html" class="return-link">← Retour à la gestion</a>
+    </div>
+</body>
+</html>
